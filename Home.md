@@ -145,7 +145,6 @@ git push origin HEAD
 ---
 
 ## **Future Website Goals**
-- Redirect `thetataumiami.com` domain to `thetataumiamiuniversity.web.app`.  
 - Automate **final points export** with calculations and email dispatch.  
 - Integrate **Google Calendar** using JavaScript.  
 - Create a **brother catalog** with contact info.  
